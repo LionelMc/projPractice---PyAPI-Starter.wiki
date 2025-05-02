@@ -1,3 +1,0 @@
-# 📦 Descripción del Proyecto
-
-Este proyecto está diseñado para facilitar el desarrollo colaborativo de una API funcional en Python utilizando el potente framework FastAPI. Su objetivo principal es permitir la creación rápida de endpoints básicos que devuelvan datos en formato JSON estático como prueba de concepto y funcionamiento. Además, incorpora una plantilla para documentar de manera organizada los cambios realizados antes de cada nueva versión.
